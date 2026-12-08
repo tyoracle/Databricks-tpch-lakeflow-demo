@@ -24,19 +24,8 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://dbc-78d92c1b-3cff.cloud.databricks.com
+      host: https://dbc-ea8b280a-e215.cloud.databricks.com
     variables:
       catalog: workspace
-      schema: ${workspace.current_user.short_name}
-  prod:
-    mode: production
-    workspace:
-      host: https://dbc-78d92c1b-3cff.cloud.databricks.com
-      # We explicitly deploy to /Workspace/Users/jr.vera.ma@gmail.com to make sure we only have a single copy.
-      root_path: /Workspace/Users/jr.vera.ma@gmail.com/.bundle/${bundle.name}/${bundle.target}
-    variables:
-      catalog: workspace
-      schema: prod
-    permissions:
-      - user_name: jr.vera.ma@gmail.com
-        level: CAN_MANAGE
+      schema: lf_demo
+ 
